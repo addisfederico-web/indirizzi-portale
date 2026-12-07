@@ -15,8 +15,8 @@ il 3 di ogni mese.
 Note:
 
 - C'è un file per comune, così ogni mese cambiano solo i file dei comuni che hanno modificato qualcosa.
-- Le coordinate sono presenti solo dove il comune le ha inserite (una minoranza dei civici, in crescita):
-  `dati/comuni.csv` indica la copertura di ogni comune.
+- Le coordinate (longitudine `x` e latitudine `y`, WGS84) sono presenti dove il comune le ha inserite o
+  validate: a dicembre 2026 circa tre civici su quattro. `dati/comuni.csv` indica la copertura di ogni comune.
 - `progressivo_strada` collega i civici alla strada nello stradario; `progressivo_civico` è
   l'identificativo nazionale del civico.
 
